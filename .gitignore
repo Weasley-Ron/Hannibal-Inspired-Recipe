@@ -1,0 +1,11 @@
+# Web dependencies and generated output
+node_modules/
+dist/
+.DS_Store
+
+# Unused local image-processing sources
+assets/
+
+# Local-only Mini Program settings and deployment URL
+miniprogram/config.js
+miniprogram/project.private.config.json

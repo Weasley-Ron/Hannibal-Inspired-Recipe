@@ -1,0 +1,12 @@
+{
+  "pages": ["pages/archive/index"],
+  "window": {
+    "navigationBarTitleText": "Rolodex Recipe Archive",
+    "navigationBarBackgroundColor": "#0b100f",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0b100f",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "sitemapLocation": "sitemap.json"
+}

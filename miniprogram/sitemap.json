@@ -1,0 +1,4 @@
+{
+  "desc": "Rolodex Recipe Archive sitemap",
+  "rules": [{ "action": "allow", "page": "*" }]
+}
